@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title">
+<title id="title">Cloud, platforms and automation</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#26394f"/></pattern>
+<linearGradient id="bg"><stop stop-color="#091322"/><stop offset="1" stop-color="#10263b"/></linearGradient>
+<style>
+text{font-family:monospace;fill:#9db6cf;font-size:16px}
+.wire{stroke:#375d77;stroke-width:3;fill:none}
+.packet{stroke:#62f5d1;stroke-dasharray:12 210;animation:flow 3s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-222}}
+.led{animation:blink 2s ease-in-out infinite alternate}
+@keyframes blink{to{opacity:.22}}
+@media(prefers-reduced-motion:reduce){.led,.packet{animation:none}}
+</style></defs>
+<rect width="960" height="280" rx="20" fill="url(#bg)"/>
+<rect width="960" height="280" rx="20" fill="url(#grid)"/>
+<circle class="led" cx="52" cy="65" r="6" fill="#62f5d1"/>
+<text x="70" y="71" style="fill:#62f5d1;letter-spacing:3px">PLATFORM ENGINEERING</text>
+<text x="43" y="152" style="font:700 62px Arial,sans-serif;fill:#f4f8ff;letter-spacing:-2px">robinerhardt</text>
+<text x="48" y="207" style="font-size:20px">Cloud / Platforms / Homelab</text>
+<path class="wire" d="M653 140H730Q746 140 746 124V80Q746 64 762 64H812M653 140H812M653 140H730Q746 140 746 156V200Q746 216 762 216H812"/>
+<path class="wire packet" d="M653 140H730Q746 140 746 124V80Q746 64 762 64H812"/>
+<path class="wire packet" style="animation-delay:-1s" d="M653 140H812"/>
+<path class="wire packet" style="animation-delay:-2s" d="M653 140H730Q746 140 746 156V200Q746 216 762 216H812"/>
+<g fill="#102337" stroke="#90baff" stroke-width="2">
+<rect x="552" y="95" width="108" height="90" rx="14"/>
+<path d="M570 119h72v15h-72zM570 146h72v15h-72z"/>
+<rect x="812" y="39" width="104" height="50" rx="10"/>
+<rect x="812" y="115" width="104" height="50" rx="10"/>
+<rect x="812" y="191" width="104" height="50" rx="10"/>
+</g>
+<g fill="#62f5d1"><circle cx="580" cy="126" r="3"/><circle class="led" cx="580" cy="153" r="3"/></g>
+<g text-anchor="middle"><text x="606" y="211">SERVER</text><text x="864" y="70">K8s</text><text x="864" y="146">VMs</text><text x="864" y="222">Storage</text></g>
+</svg>

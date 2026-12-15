@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132">
+<title>Technical Focus</title>
+<style>text{font:20px monospace;fill:#d7e8ff}.run{stroke:#62f5d1;stroke-width:3;stroke-dasharray:38 420;animation:go 5s linear infinite}@keyframes go{to{stroke-dashoffset:-458}}.live{animation:pulse 2s infinite alternate}@keyframes pulse{to{opacity:.3}}@media(prefers-reduced-motion:reduce){.run,.live{animation:none}}</style>
+<rect width="960" height="132" fill="#0c1c30" rx="18"/>
+<text x="30" y="46" style="fill:#62f5d1;font-size:16px;letter-spacing:2px">02 / SKILLS</text><path d="M338 46H844" stroke="#375d77" stroke-width="3"/><path class="run" d="M338 46H844"/><text x="30" y="94" style="font:bold 36px Arial;fill:white">Technical Focus</text><text x="412" text-anchor="middle" y="99">Cloud</text><circle cx="412" cy="46" r="14" fill="#132f46" stroke="#90baff"/><circle class="live" cx="412" cy="46" r="7" fill="#62f5d1"/><text x="744" text-anchor="middle" y="99">Hardware &amp; IoT</text><circle cx="744" cy="46" r="14" fill="#132f46" stroke="#90baff"/><circle class="live" cx="744" cy="46" r="7" fill="#62f5d1"/></svg>
