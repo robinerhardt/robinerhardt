@@ -4,6 +4,10 @@ I build smart home hardware with ESPHome, maintain a Bluetooth integration for H
 
 ## ![Selected projects](assets/lab.svg)
 
+### InkPlot · Handwriting and pen plotting
+
+I build [InkPlot](https://github.com/robinerhardt/inkplot), a self-hosted web app that turns text into pen strokes using a personal handwriting profile. The editor, simulation and G-code export share the same geometry pipeline. InkPlot supports German, English and Japanese writing, with guided calibration and a Moonraker connection for Klipper printers.
+
 ### TrueNAS · Replication orchestration
 
 I automate replication with TrueNAS. My focus is on coordinating backup jobs, making failures easy to spot and testing how automation behaves when a run is interrupted.
